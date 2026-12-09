@@ -1,0 +1,7 @@
+{
+  "appId": "br.com.silvasantos.gestao",
+  "appName": "Silva Santos Gestão",
+  "webDir": "www",
+  "backgroundColor": "#0a2145",
+  "android": { "allowMixedContent": false }
+}
